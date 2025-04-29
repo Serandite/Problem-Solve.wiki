@@ -2,14 +2,14 @@
 * 데이터를 저장하기 위해 데이터의 형태를 정해주는 것입니다.
 
 ![제목 없음](https://github.com/Unity2033/C-Sharp-Language/assets/82032086/06e09fb3-3e29-49e3-9440-828f2bee66bd)
+![image](https://github.com/user-attachments/assets/733be585-1ef9-47c6-8cc8-6d69bcc7339a)
 
 * 자료형은 각각의 자료형마다 크기가 정해져 있으며, 자료형의 크기는 바이트 단위로 이루어져 습니다.
 
 * 자료형의 경우 자료형에 따라 저장할 수 있는 값의 종류와 범위가 결정되어 있습니다.
 
-### <span style="color:blue">char
+### char
  하나의 문자를 저장하기 위한 자료형입니다.
-<span style="color:blue">글자파란색</span>
 
  값의 표현 범위 : -128 ~ 127
 
