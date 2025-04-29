@@ -9,6 +9,7 @@
 
 ### <span style="color:blue">char
  하나의 문자를 저장하기 위한 자료형입니다.
+<span style="color:blue">글자파란색</span>
 
  값의 표현 범위 : -128 ~ 127
 
