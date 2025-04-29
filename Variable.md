@@ -3,12 +3,10 @@
 * 데이터를 저장할 수 있는 메모리 공간을 생성하는 것입니다.
 
 ```
-internal class Program
+
+void main()
 {
-    static void Main(string[] args)
-    {
-        int data;
-    }
+    int data;
 }
 ```
 * 변수는 컴퓨터 메모리 RAM에 저장되며, CPU에게 값을 전달하는 목적으로 사용됩니다.
