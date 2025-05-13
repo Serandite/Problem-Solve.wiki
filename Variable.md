@@ -10,11 +10,9 @@ void main()
 ```
 * 변수는 컴퓨터 메모리 RAM에 저장되며, CPU에게 값을 전달하는 목적으로 사용됩니다.
 
-![제목 없음](https://github.com/user-attachments/assets/a8128bec-94d1-4d06-974b-30ecd946c0b8)
-
+![ram-683250_640](https://github.com/user-attachments/assets/9bc3afe6-95e8-46a1-aa2b-5abd84a3d877)
 
 * 변수의 메모리 공간은 프로그램이 실행될 때마다 바뀌며, 변수의 메모리 접근은 이름으로 할 수 있습니다.
-
 
 * 변수를 생성할 때 값을 넣지 않고 생성하게 되면 쓰레기 값이 메모리에 저장됩니다.
 
