@@ -4,7 +4,9 @@
 ```
 void main()
 {
-   const int float = 3.141592f;
+   const int circumference = 3.141592f;
+
+   circumference = 5.125f; 
 }
 ```
 
