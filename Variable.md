@@ -16,6 +16,8 @@ void main()
 
 * 변수를 생성할 때 값을 넣지 않고 생성하게 되면 쓰레기 값이 메모리에 저장됩니다.
 
+***
+
 #### variable naming conventions
 1. 변수의 이름으로 예약어를 사용할 수 있습니다.
 
@@ -58,6 +60,8 @@ void main()
         int under_Score;
 }
 ```
+
+***
 
 #### assignment operators
 * 변수에 값을 저장하기 위해 사용하는 연산자입니다.
