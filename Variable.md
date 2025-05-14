@@ -65,7 +65,7 @@ void main()
 ```
 void main()
 {
-        int storage = 10;
+        float weight = 67.5f;
 }
 ```
 * 컴파일된 프로그램에는 상수 값이 이미 포함되어 있고, 실행될 때 그 값을 복사해서 변수에 저장하게 됩니다.
