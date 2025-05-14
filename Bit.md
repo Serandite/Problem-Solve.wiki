@@ -5,6 +5,6 @@
 
 * 메모리는 비트 단위로 데이터를 저장할 수 있으며, 1개의 비트에는 0 또는 1의 값만 저장할 수 있습니다
 
-#### Process of converting decimal to binary
+#### process of converting decimal to binary
 * 10진수를 1이 될 때까지 계속 2로 나누어 준 다음 나눈 위치의 나머지 값을 아래에서 위로 순서대로 정렬합니다.
 
