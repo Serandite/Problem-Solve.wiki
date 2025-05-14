@@ -2,7 +2,6 @@
 
 ![computer-7336378_640](https://github.com/user-attachments/assets/c7cd4b5e-b6b5-4601-b87a-296488146a64)
 
-
 * 메모리는 비트 단위로 데이터를 저장할 수 있으며, 1개의 비트에는 0 또는 1의 값만 저장할 수 있습니다
 
 #### process of converting decimal to binary
