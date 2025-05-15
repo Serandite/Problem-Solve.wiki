@@ -51,3 +51,43 @@ void main()
 }
 ```
 * 표준 출력 함수는 일시적으로 데이터를 저장하는 메모리 공간에 데이터를 저장한 다음, 저장된 문자열을 표준 출력 장치에 출력합니다.
+
+#### format specifier
+* 특정한 값을 특정한 형식으로 지정하기 위해 사용되는 기호입니다.
+
+| 형식 지정자 | 설명                            |
+|-------------|---------------------------------|
+| `%d`        | 정수        |
+| `%f`        | 실수       |
+| `%s`        | 문자열        |
+| `%c`        | 단일 문자          |
+| `%x`        | 16 진수           |
+| `%u`        | 부호 없는 10진수 정수    |
+| `%p`        | 메모리 주소 |
+
+
+```
+#include <stdio.h>
+
+void main()
+{
+    char character = 'A';
+
+    printf(" The value of the character variable : %c", character);
+}
+```
+
+* 형식 지정자는 하나의 표준 출력 함수에 여러 개의 서식을 넣을 수 있으며, 서식 지정자의 순서는 왼쪽에서부터 시작합니다.
+
+```
+#include <stdio.h>
+
+void main()
+{
+    float decimal = 6.125f;
+
+    printf("The value of the decimal variable : %c", decimal);
+}
+```
+
+형식 지정자의 경우 변수의 형태가 일치하지 않으면 원하는 값이 출력되지 않습니다.
