@@ -94,6 +94,45 @@ void main()
 }
 ```
 
-
 * 관계 연산자는 조건이 맞을 때 1이라는 값으로 반환되며, 조건이 틀릴 때는 0이라는 값으로 반환됩니다.
 
+#### if statement
+* 어떤 특정한 조건을 비교하여 조건이 맞다면 실행되는 명령문입니다.
+
+```
+#include <stdio.h>
+
+void main()
+{
+    int level = 99;
+
+    if(level == 99)
+    {
+        printf("You can get promoted.");
+    }
+}
+```
+* if 문은 조건은 1일 때 실행이 되며, 0일 때 실행되지 않습니다.
+
+#### else if statement
+* if문에서 여러 개의 조건을 순차적으로 검사하고 싶을 때 사용하는 조건문입니다.
+
+```
+#include <stdio.h>
+
+void main()
+{
+    int second = 3600;
+
+    if(second == 60)
+    {
+        printf("1 minute");
+    }
+    else if(second == 3600)
+    {
+        printf("1 hour");
+    }
+}
+```
+
+* else if 문의 경우 여러 개를 사용할 수 있으며, if 문부터 위에서 하나씩 검사하다가 가장 먼저 조건이 맞는 분기로 들어간 다음 끝냅니다.
