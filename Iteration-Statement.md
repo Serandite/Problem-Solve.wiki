@@ -12,7 +12,17 @@
 
 void main()
 {
-   
+   	int protine= 0;
+	
+	int calorie = ++protine;
+	
+	printf("The value of the protein variable after pre-increment : %d\n", protine);
+	printf("Value of Calorie Variable: : %d\n", calorie);
+	
+	calorie = --protine;
+	
+	printf("The value of the protein variable after pre-decrement : %d\n", protine);
+	printf("Value of Calorie Variable: : %d\n", calorie);
 }
 ```
 
