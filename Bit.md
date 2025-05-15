@@ -85,7 +85,22 @@ void main()
 {
     char packet = 6; 
 
-    printf("Result of shifting the variable to the left twice : %d", packet << 2);
+    printf("Result of shifting the packet variable to the left twice : %d", packet << 2);
+}
+```
+
+| 연산자               | 기호     | 정의                       |
+|----------------------|----------|----------------------------------|
+| Right Shift Operator      | >> | 값의 모든 비트를 지정한 수만큼 오른쪽으로 이동시키는 연산자입니다.                    |
+
+```
+#include <stdio.h>
+
+void main()
+{
+    char packet = 15; 
+
+    printf("Result of shifting the packet variable to the right twice : %d", packet >> 2);
 }
 ```
 
