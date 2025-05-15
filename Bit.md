@@ -73,4 +73,20 @@ void main()
     printf("The result of the NOT operation : %d", ~power);
 }
 ```
+
+| 연산자               | 기호     | 정의                       |
+|----------------------|----------|----------------------------------|
+| `NOT Operator`      | << | 값의 모든 비트를 지정한 수만큼 왼쪽으로 이동시키는 연산자입니다.                    |
+
+```
+#include <stdio.h>
+
+void main()
+{
+    char packet = 6; 
+
+    printf("Result of shifting the variable to the left twice : %d", packet << 2);
+}
+```
+
 * 비트의 경우 가장 앞에 있는 비트는 부호를 나타내며, 1이 있다면 값은 음수가 됩니다.
