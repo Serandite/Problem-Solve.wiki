@@ -97,7 +97,7 @@ void main()
 * 관계 연산자는 조건이 맞을 때 1이라는 값으로 반환되며, 조건이 틀릴 때는 0이라는 값으로 반환됩니다.
 
 #### if statement
-* 어떤 특정한 조건을 비교하여 조건이 맞다면 실행되는 명령문입니다.
+* 어떤 특정한 조건을 비교하여 조건이 맞다면 실행되는 조건문입니다.
 
 ```
 #include <stdio.h>
@@ -135,4 +135,31 @@ void main()
 }
 ```
 
-* else if 문의 경우 여러 개를 사용할 수 있으며, if 문부터 위에서 하나씩 검사하다가 가장 먼저 조건이 맞는 분기로 들어간 다음 끝냅니다.
+* else if 문의 경우 여러 개를 사용할 수 있으며, if 문부터 위에서 하나씩 검사하다가 가장 먼저 조건이 맞는 분기로 들어갑니다.
+
+#### else statement
+* if 문을 포함한 여러 조건문에서 모든 조건이 맞지 않을 때 실행되는 실행되는 조건문입니다.
+
+```
+#include <stdio.h>
+
+void main()
+{
+    int number= 0;
+
+    if(number > 0)
+    {
+        printf("Positive Number");
+    }
+    else if(number < 0)
+    {
+        printf("Negative Number");
+    }
+    else
+    {
+        printf("Integer");
+    }
+}
+```
+
+*  if 문에 연결된 모든 조건문의 조건이 맞을 때 가장 위에 있는 조건문만 실행됩니다.
