@@ -1,5 +1,7 @@
 * 데이터를 나타내는 최소의 단위이며, 0 또는 1의 조합으로 논리 계산을 하는 단위입니다.
 
+![제목_없음-removebg-preview](https://github.com/user-attachments/assets/d74cc483-d066-492f-a005-9f0dc110ebfe)
+
 * 메모리는 비트 단위로 데이터를 저장할 수 있으며, 1개의 비트에는 0 또는 1의 값만 저장할 수 있습니다.
 
 #### process of converting decimal to binary
