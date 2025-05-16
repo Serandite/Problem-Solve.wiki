@@ -120,9 +120,9 @@ void main()
 
 * IEEE 754 표준
 
-> 32비트 단정도 (Single Precision): 1비트 부호, 8비트 지수, 23비트 가수
+> 32비트 단정도 (Single Precision) : 1 Bit (Sign) - 8 Bit (Exponent), 23 Bit (Mantissa)
 
-> 64비트 배정도 (Double Precision): 1비트 부호, 11비트 지수, 52비트 가수
+> 64비트 배정도 (Double Precision) : 1 Bit (Sign) - 11 Bit (Exponent), 52 Bit (Mantissa)
 
 * 부동 소수점은 컴퓨터에서 실수를 표현하기 위한 효율적인 방법이지만, 정밀도와 근사값의 특성으로 인해 일부 제한이 있습니다.
 
@@ -134,4 +134,3 @@ void main()
    2. 지수 계산 : 소수점을 이동한 만큼 지수(Exponent)를 계산하여 표시합니다.
 
    3. 표준화 : 정규화된 형태에서는 가수의 첫 번째 1을 생략하고 나머지 비트만 저장합니다.
-
