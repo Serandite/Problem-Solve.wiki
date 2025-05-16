@@ -104,6 +104,38 @@ void main()
 
 * 비트의 경우 가장 앞에 있는 비트는 부호를 나타내며, 1이 있다면 값은 음수가 됩니다.
 
+#### over flow
+* 특정한 자료형이 표현할 수 있는 최댓값의 범위를 넘어서 연산을 수행하는 과정입니다.
+
+```
+#include <stdio.h>
+
+void main()
+{
+    char data = 128; 
+
+    printf("Value of the data variable" : %d", data);
+}
+```
+
+* 오버플로우는 부호 없는 자료형에서도 똑같이 발생하며, 실수일 때 오버플로우가 발생하면 infinity라는 값으로 출력합니다.
+
+#### under flow
+* 특정한 자료형이 표현할 수 있는 최솟값의 범위를 넘어서 연산을 수행하는 과정입니다.
+
+```
+#include <stdio.h>
+
+void main()
+{
+    char data = -130; 
+
+    printf("Value of the data variable" : %d", data);
+}
+```
+
+* 언더플로우는 부호 없는 자료형에서도 똑같이 발생하며, 실수일 때 언더플로우가 발생하면 0이라는 값으로 출력합니다.
+
 #### fixed point
 * 소수점의 위치를 미리 고정한 다음 실수를 표현하는 방식입니다.
 
