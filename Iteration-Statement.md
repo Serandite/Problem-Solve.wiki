@@ -48,3 +48,41 @@ void main()
 	printf("Value of weight Variable: : %d\n", weight);
 }
 ```
+
+#### for statement
+* 초기식을 연산하여 조건식의 결과에 따라 특정한 수만큼 반복하는 반복문입니다.
+
+```
+#include <stdio.h>
+
+void main()
+{
+     for(int i = 0; i < 5; i++)
+     {
+         printf("Process");
+     }
+}
+```
+
+* 반복문의 경우 초기화 → 조건 검사 → 실행 → 증감의 구조로 동작합니다.
+
+#### while statement
+* 특정 조건을 만족할 때까지 계속해서 주어진 명령문을 실행하는 반복문입니다.
+
+```
+#include <stdio.h>
+
+void main()
+{
+     int count = 5;
+   
+     while(count < 5)
+     {
+         printf("Execute");
+
+         count--;
+     }
+}
+```
+
+
