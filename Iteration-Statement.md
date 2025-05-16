@@ -57,10 +57,10 @@ void main()
 
 void main()
 {
-     for(int i = 0; i < 5; i++)
-     {
-         printf("Process");
-     }
+        for(int i = 0; i < 5; i++)
+        {
+           printf("Process");
+        }
 }
 ```
 
@@ -74,14 +74,14 @@ void main()
 
 void main()
 {
-     int count = 5;
+        int count = 5;
    
-     while(count < 5)
-     {
-         printf("Execute");
+        while(count < 5)
+        {
+           printf("Execute");
 
-         count--;
-     }
+           count--;
+        }
 }
 ```
 
