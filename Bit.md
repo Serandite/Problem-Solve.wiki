@@ -117,6 +117,7 @@ void main()
     printf("Value of the data variable" : %d", data);
 }
 ```
+![제목_없음-removebg-preview-removebg-preview](https://github.com/user-attachments/assets/c764d119-dfbe-4a4b-9e15-5c63406ae429)
 
 * 오버플로우는 부호 없는 자료형에서도 똑같이 발생하며, 실수일 때 오버플로우가 발생하면 infinity라는 값으로 출력합니다.
 
@@ -133,6 +134,9 @@ void main()
     printf("Value of the data variable" : %d", data);
 }
 ```
+
+![제목_없음-removebg-preview](https://github.com/user-attachments/assets/2817f794-01a4-4980-b7a7-b9447a421bf3)
+
 
 * 언더플로우는 부호 없는 자료형에서도 똑같이 발생하며, 실수일 때 언더플로우가 발생하면 0이라는 값으로 출력합니다.
 
