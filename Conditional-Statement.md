@@ -169,7 +169,44 @@ void main()
 
 | 연산자 | 이름       | 설명                                  |
 |--------|------------|-----------------------------------------|
-| &&   | AND   | 두 개의 조건이 모두 맞다면 실행되는 연산자               |
+| &&   | AND   | 두 개의 조건이 모두 맞다면              |
 
+
+```
+#include <stdio.h>
+
+void main()
+{
+    int score = 60;
+    int attendance = 80;    
+
+    if(score >= 60 && attendace >= 80)
+    {
+        printf("Graduate");
+    }
+}
+```
+
+| 연산자 | 이름  | 설명                                    |
+|--------|-------|-----------------------------------------|
+| &vert;&vert;  | OR    | 두 개의 조건 중 하나라도 맞다면         |
+
+```
+#include <stdio.h>
+
+void main()
+{
+    int age = 20;    
+
+    if (age >= 18 || age >= 65) 
+    {
+        printf("Discount applied.");
+    } 
+    else 
+    {
+        printf("Discount not applied.\n");
+    }
+}
+```
 
 * 조건문에서 하나 이상의 조건이 있다면 왼쪽부터 조건을 검사합니다.
