@@ -209,4 +209,26 @@ void main()
 }
 ```
 
+| 연산자 | 이름       | 설명                                  |
+|--------|------------|-----------------------------------------|
+| !   | NOT   | 하나의 조건이 반전된다면          |
+
+```
+#include <stdio.h>
+
+void main()
+{
+    int power = 0;    
+
+    if (!power) 
+    {
+        printf("The Power is on.");
+    } 
+    else
+    {
+        printf("The Power is off.");
+    }
+```
+
 * 조건문에서 하나 이상의 조건이 있다면 왼쪽부터 조건을 검사합니다.
+
