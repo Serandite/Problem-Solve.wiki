@@ -50,4 +50,21 @@ void main()
 
 * 포인터 변수의 크기는 중앙 처리 장치가 한 번에 처리할 수 있는 크기로 정해지며, 한 번에 처리할 수 있는 크기는 운영체제에 따라 크기가 결정됩니다.
 
+#### generic pointer
+* 자료형이 정해지지 않은 상태로 모든 자료형을 저장할 수 있는 포인터입니다.
 
+```
+#include <stdio.h>
+
+void main()
+{
+    int experience = 100;
+
+    void * pointer = &experience ;
+
+    *address = 20;
+
+    printf("The value pointed to by the void pointer : %d", * (int *) pointer);
+}
+```
+* 범용 포인터는 메모리 주소에 접근해서 값을 변경할 수 없으므로, 변수의 메모리에 접근하려면 범용 포인터가 가리키는 변수의 자료형으로 변환을 해주어야 합니다.
