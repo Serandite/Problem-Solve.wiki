@@ -84,12 +84,30 @@ void main()
 * 함수 내에 선언된 변수로, 함수가 호출될 때 생성되며, 함수가 종료되면 메모리에서 사라지는 특성을 가지고 있는 변수입니다.
 
 ```
+#include <stdio.h>
+
 void main()
 {
         int count;
+
+        printf("the value of the count variable : %d", count);
 }
 ```
 
 * 지역 변수는 선언과 동시에 초기화하지 않으면, 이전에 메모리 위치에 존재했던 값을 가지게 됩니다.
 
 #### Global Variable
+* 함수 외부에 선언된 변수로, 프로그램이 실행될 때 생성되며, 프로그램이 종료되어야만 메모리에서 사라지는 특성을 가지고 있는 변수입니다.
+
+```
+#include <stdio.h>
+
+int temperature;
+
+void main()
+{
+    printf("the value of the temperature variable : %d", temperature); 
+}
+```
+
+* 전역 변수는 선언과 동시에 초기화가 되어 있지 않으면 자동으로 초기화됩니다.
