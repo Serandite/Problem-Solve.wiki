@@ -15,7 +15,7 @@ void main()
 
 * 변수의 메모리 공간은 프로그램이 실행될 때마다 바뀌며, 변수의 메모리 접근은 이름으로 할 수 있습니다.
 
-#### variable naming conventions
+#### Variable Naming Conventions
 1. 변수의 이름으로 예약어를 사용할 수 있습니다.
 
 ``` 
@@ -58,7 +58,7 @@ void main()
 }
 ```
 
-#### assignment operators
+#### Assignment Operators
 * 변수에 값을 저장하기 위해 사용하는 연산자입니다.
 
 ```
@@ -80,7 +80,7 @@ void main()
 
 * 변수는 프로그램이 실행되는 동안 값을 바꿀 수 있으며, 원래 저장되어 있는 값은 새로 저장되는 값에 의해 지워집니다.
 
-#### local variable
+#### Local Variable
 * 함수 내에 선언된 변수로, 함수가 호출될 때 생성되며, 함수가 종료되면 메모리에서 사라지는 특성을 가지고 있는 변수입니다.
 
 ```
@@ -91,3 +91,5 @@ void main()
 ```
 
 * 지역 변수는 선언과 동시에 초기화하지 않으면, 이전에 메모리 위치에 존재했던 값을 가지게 됩니다.
+
+#### Global Variable
