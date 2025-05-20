@@ -8,6 +8,7 @@ void main()
     int data;
 }
 ```
+
 * 변수는 컴퓨터 메모리 RAM에 저장되며, CPU에게 값을 전달하는 목적으로 사용됩니다.
 
 ![ram-683250_640](https://github.com/user-attachments/assets/9bc3afe6-95e8-46a1-aa2b-5abd84a3d877)
@@ -85,7 +86,7 @@ void main()
 ```
 void main()
 {
-        int count = 5;
+        int count;
 }
 ```
 
