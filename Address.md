@@ -60,11 +60,15 @@ void main()
 {
     int experience = 100;
 
+    float accuracy = 75.5f;   
+
     void * pointer = &experience ;
 
-    *address = 20;
-
     printf("The value pointed to by the void pointer : %d", * (int *) pointer);
+
+    pointer = &accuracy 
+
+    printf("The value pointed to by the void pointer : %d", * (float *) pointer);
 }
 ```
 * 범용 포인터는 메모리 주소에 접근해서 값을 변경할 수 없으므로, 변수의 메모리에 접근하려면 범용 포인터가 가리키는 변수의 자료형으로 변환을 해주어야 합니다.
