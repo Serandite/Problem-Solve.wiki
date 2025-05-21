@@ -111,3 +111,29 @@ void main()
 ```
 
 * 전역 변수는 선언과 동시에 초기화가 되어 있지 않으면 자동으로 초기화됩니다.
+
+#### Static Variable
+* 프로그램이 실행되는 동안 메모리에 존재하며, 선언된 범위 내에서만 접근이 가능한 특성을 가지고 있는 변수입니다.
+
+```
+#include <stdio.h>
+
+void Increase()
+{
+    static int score = 0;
+
+    score ++;
+
+    printf("value of the score variable : %d\n", score);
+}
+
+int main() 
+{
+    Increase();
+    Increase();
+    Increase();
+
+    return 0;
+}
+```
+* 정적 변수는 단 한 번만 초기화가 이루어집니다.
