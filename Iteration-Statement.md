@@ -1,6 +1,6 @@
 * 프로그램 내에서 특정한 작업을 반복적으로 수행하는 명령문입니다.
 
-#### increment and decrement operators
+#### Increment & Decrement Operators
 * 피연산자를 하나씩 증가시키거나 감소시킬 때 사용하는 연산자입니다.
 
 | 연산자  | 기호                      | 정의                     |
