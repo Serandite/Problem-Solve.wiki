@@ -49,7 +49,7 @@ void main()
 }
 ```
 
-#### For Statement
+#### for Statement
 * 초기식을 연산하여 조건식의 결과에 따라 특정한 수만큼 반복하는 반복문입니다.
 
 ```
@@ -66,7 +66,7 @@ void main()
 
 * 반복문이 동작되는 순서는 초기화 → 조건 검사 → 실행 → 증감의 구조로 동작합니다.
 
-#### While Statement
+#### while Statement
 * 특정 조건을 만족할 때까지 계속해서 주어진 명령문을 실행하는 반복문입니다.
 
 ```
@@ -87,7 +87,7 @@ void main()
 
 * 반복문은 순차적으로 실행하면서 조건 분기(Branch)를 만나게 되면, 어느 쪽으로 실행 흐름이 갈지 미리 예측(branch prediction)합니다.
 
-#### Do While Statement
+#### do while Statement
 * 조건과 상관없이 한 번의 작업을 수행한 다음 조건에 따라 명령문을 실행하는 반복문입니다.
 
 ```
