@@ -11,7 +11,7 @@ void main()
 
 * 변수는 컴퓨터 메모리 RAM에 저장되며, CPU에게 값을 전달하는 목적으로 사용됩니다.
 
-![제목_없음-removebg-preview](https://github.com/user-attachments/assets/7b253b3b-14d3-465b-bf5a-b10b8831a486)
+![ram-683250_640](https://github.com/user-attachments/assets/792049e8-89a3-4cd6-a886-80ab474373e2)
 
 * 변수의 메모리 공간은 프로그램이 실행될 때마다 바뀌며, 변수의 메모리 접근은 이름으로 할 수 있습니다.
 
