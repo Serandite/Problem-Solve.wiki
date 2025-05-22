@@ -10,7 +10,35 @@
 void main()
 {
      int array[5];
+
+     array[0] = 10;
+     array[1] = 20;
+     array[2] = 30;
 }
 ```
 
 * 배열은 원하는 원소에 원하는 값을 저장할 수 있으며, 배열의 크기는 컴파일이 되는 시점부터 고정된 메모리 공간을 가지게 됩니다.
+
+```
+#include <stdio.h>
+
+void main()
+{
+     int array[ ] = { 10, 20, 30 };
+}
+```
+
+* 배열의 크기는 생략할 수 있으며, 초기화 목록에서 설정한 요소에 따라 배열의 크기가 결정됩니다.
+
+```
+#include <stdio.h>
+
+void main()
+{
+     int array[3] = { 10, 20, 30 };
+
+     printf("The address of the array is : %p", array);
+}
+```
+
+* 배열은 연속적인 메모리 공간을 가지며, 배열의 이름은 배열의 시작 주소를 의미합니다.
