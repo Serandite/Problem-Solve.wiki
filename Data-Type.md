@@ -66,3 +66,20 @@
 | `unsigned long long` | 8 바이트 | 0 ~ 18,446,744,073,709,551,615
 
 * 실수는 IEEE 754 구조가 부호 비트를 포함하고 있으므로, 부호 없이 사용할 수 없습니다.
+
+#### Implicit Type Conversion
+* 서로 다른 자료형으로 연산이 이루어질 때 자료형의 크기가 큰 자료형으로 변환되는 과정입니다.
+
+```
+#include <stdio.h>
+
+void main()
+{
+    int integer = 10;
+    float decimal = 7.5f;
+
+    printf("The result of the calculation between an integer variable and a decimal variable : %d", integer + decimal);
+}
+```
+
+* 암묵적 형 변환이 발생하면 CPU는 값을 새로운 자료형에 맞추어 해석하거나 처리하는 방식을 변경합니다.
