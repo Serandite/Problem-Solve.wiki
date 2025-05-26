@@ -164,6 +164,32 @@ void main()
 
 *  if 문에 연결된 모든 조건문의 조건이 맞을 때 가장 위에 있는 조건문만 실행됩니다.
 
+#### switch Statement
+* 어떤 결과에 따라 그 결과부터 실행되는 명령문입니다.
+
+```
+#include <stdio.h>
+
+void main()
+{
+    int day = 1;
+
+    switch(day)
+    {
+        case 1 : printf("Monday");
+        case 2 : printf("Tuesday");
+        case 3 : printf("Wednesday");
+        case 4 : printf("Thursday");
+        case 5 : printf("Friday");
+        case 6 : printf("Saturday");
+        case 7 : printf("Sunday");
+    }
+}
+```
+
+* switch 문에는 조건식으로 실수형 변수와 실수형 상수를 사용할 수 없습니다
+
+
 #### Logical Operators
 * 두 개 이상의 조건을 결합하거나 하나의 조건을 반전시키는 연산자입니다.
 
